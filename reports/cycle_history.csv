@@ -1,1 +1,2 @@
 cycle_id,timestamp_utc,hypothesis_id,hypothesis_title,oos_events,oos_pf,oos_net_expectancy_pct,oos_t_stat,control_diff_pct,verdict,notes
+20270101_003947_695b27,2027-01-01 00:45 UTC,IPO_LOCKUP_180D_REBOUND_V1,180-Day IPO Lockup Expiration Oversold Mean-Reversion,160,1.450,-3.580,2.68,0.550,REJECT,"HARD REJECT (synthetic/random code detected: ['\\bnp\\.random\\.', '\\brandom\\.(gauss|normalvariate|uniform|randint|choice|seed)\\b', '\\belse\\s+(1\\.[234]\\d*|2\\.[01]\\d*|0\\.[23]\\d*|65|60|150)\\"
